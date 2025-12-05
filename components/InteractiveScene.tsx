@@ -4,6 +4,7 @@ import { Canvas, useFrame } from '@react-three/fiber';
 import { Edges, ContactShadows, Float, OrbitControls } from '@react-three/drei';
 import * as THREE from 'three';
 import { RefreshCw } from 'lucide-react';
+import { brandColors } from '../brand';
 
 // Locally extend JSX namespace to include Three.js elements that are missing from the environment types
 declare global {
@@ -47,8 +48,8 @@ interface CubeData {
 }
 
 // --- Constants ---
-const CORNERSTONE_COLOR = '#FFA62B';
-const EDGE_COLOR_DEFAULT = '#FFFFFF';
+const CORNERSTONE_COLOR = brandColors.accent;
+const EDGE_COLOR_DEFAULT = brandColors.white;
 const CUBE_SIZE = 0.95; // Visual size
 const MAX_CUBES = 50;
 
@@ -195,7 +196,7 @@ export const InteractiveScene = () => {
         
       {/* 3D Scene */}
       <Canvas shadows camera={{ position: [5, 4, 5], fov: 35 }}>
-        <fog attach="fog" args={['#0B0C10', 10, 25]} />
+        <fog attach="fog" args={[brandColors.background, 10, 25]} />
         
         {/* Environment & Lighting - Dramatic Studio Settings */}
         <ambientLight intensity={0.2} />

@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cornerstone AI | Foundation for Growth</title>
     
@@ -18,18 +18,20 @@
         theme: {
           extend: {
             colors: {
-              background: '#0B0C10',
-              surface: '#121418',
-              mist: '#EAEAEA',
-              orange: '#FFA62B', // Safety Orange
-              steel: '#2C3035',
+              background: 'rgb(var(--color-background) / <alpha-value>)',
+              surface: 'rgb(var(--color-surface) / <alpha-value>)',
+              mist: 'rgb(var(--color-mist) / <alpha-value>)',
+              orange: 'rgb(var(--color-accent) / <alpha-value>)',
+              accent: 'rgb(var(--color-accent) / <alpha-value>)',
+              steel: 'rgb(var(--color-steel) / <alpha-value>)',
+              white: 'rgb(var(--color-white) / <alpha-value>)',
             },
             fontFamily: {
-              display: ['Space Grotesk', 'sans-serif'],
-              body: ['Manrope', 'sans-serif'],
+              display: ['var(--font-display)'],
+              body: ['var(--font-body)'],
             },
             backgroundImage: {
-              'grid-pattern': "linear-gradient(to right, #2C3035 1px, transparent 1px), linear-gradient(to bottom, #2C3035 1px, transparent 1px)",
+              'grid-pattern': "linear-gradient(to right, rgb(var(--color-steel) / 1) 1px, transparent 1px), linear-gradient(to bottom, rgb(var(--color-steel) / 1) 1px, transparent 1px)",
             }
           }
         }
@@ -41,14 +43,14 @@
         width: 8px;
       }
       ::-webkit-scrollbar-track {
-        background: #0B0C10;
+        background: rgb(var(--color-background) / 1);
       }
       ::-webkit-scrollbar-thumb {
-        background: #2C3035;
+        background: rgb(var(--color-steel) / 1);
         border-radius: 4px;
       }
       ::-webkit-scrollbar-thumb:hover {
-        background: #FFA62B;
+        background: rgb(var(--color-accent) / 1);
       }
     </style>
   <script type="importmap">

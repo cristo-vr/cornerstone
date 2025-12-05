@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Button } from './ui/Button';
 import { ArrowDown } from 'lucide-react';
 import { InteractiveScene } from './InteractiveScene';
+import { brandEffects } from '../brand';
 
 export const Hero: React.FC = () => {
   return (
@@ -24,7 +25,10 @@ export const Hero: React.FC = () => {
             className="flex items-center gap-3 border border-steel/50 px-3 py-1 rounded-full bg-surface/50 backdrop-blur-sm"
           >
             {/* Tiny Orange Dot */}
-            <div className="w-1.5 h-1.5 bg-orange rounded-full animate-pulse shadow-[0_0_8px_#FFA62B]" />
+            <div
+              className="w-1.5 h-1.5 bg-orange rounded-full animate-pulse"
+              style={{ boxShadow: brandEffects.accentGlow(0.6) }}
+            />
             <span className="text-xs uppercase tracking-widest text-mist/60 font-display">Accepting New Partners Q4 2024</span>
           </motion.div>
 

@@ -1,6 +1,9 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
+import { applyBrandTokens } from './brand';
 import App from './App';
+
+applyBrandTokens();
 
 const rootElement = document.getElementById('root');
 if (!rootElement) {

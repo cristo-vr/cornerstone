@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Line, LineChart } from 'recharts';
+import { brandColors } from '../brand';
 
 // Data representing the "Growth Paradox"
 // revenue = The Ideal (Cornerstone Trajectory)
@@ -61,14 +62,14 @@ export const Problem: React.FC = () => {
             
             <ResponsiveContainer width="100%" height="100%">
               <LineChart data={data}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#2C3035" vertical={false} horizontal={false} />
+                <CartesianGrid strokeDasharray="3 3" stroke={brandColors.steel} vertical={false} horizontal={false} />
                 {/* Hidden Axis */}
                 <XAxis dataKey="name" hide />
                 <YAxis hide />
                 
                 <Tooltip 
-                  cursor={{ stroke: '#2C3035', strokeWidth: 1 }}
-                  contentStyle={{ backgroundColor: '#121418', borderColor: '#2C3035', color: '#EAEAEA', fontSize: '12px' }}
+                  cursor={{ stroke: brandColors.steel, strokeWidth: 1 }}
+                  contentStyle={{ backgroundColor: brandColors.surface, borderColor: brandColors.steel, color: brandColors.mist, fontSize: '12px' }}
                   itemStyle={{ fontFamily: 'Manrope' }}
                 />
                 
@@ -76,11 +77,11 @@ export const Problem: React.FC = () => {
                 <Line 
                   type="monotone" 
                   dataKey="chaos" 
-                  stroke="#FFA62B" 
+                  stroke={brandColors.accent} 
                   strokeWidth={2}
                   dot={false}
                   strokeDasharray="5 5"
-                  activeDot={{ r: 4, fill: '#FFA62B' }}
+                  activeDot={{ r: 4, fill: brandColors.accent }}
                   animationDuration={2000}
                 />
 
@@ -88,10 +89,10 @@ export const Problem: React.FC = () => {
                 <Line 
                   type="monotone" 
                   dataKey="revenue" 
-                  stroke="#FFFFFF" 
+                  stroke={brandColors.white} 
                   strokeWidth={2}
                   dot={false}
-                  activeDot={{ r: 4, fill: '#FFFFFF' }}
+                  activeDot={{ r: 4, fill: brandColors.white }}
                   animationDuration={2500}
                 />
               </LineChart>

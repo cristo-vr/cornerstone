@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { Button } from './ui/Button';
+import { brandEffects } from '../brand';
 
 export const Navbar: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -28,7 +29,10 @@ export const Navbar: React.FC = () => {
         {/* Logo */}
         <div className="flex items-center gap-2">
           {/* Orange accent square */}
-          <div className="w-3 h-3 bg-orange rotate-45 shadow-[0_0_10px_rgba(255,166,43,0.3)]" />
+          <div
+            className="w-3 h-3 bg-orange rotate-45"
+            style={{ boxShadow: brandEffects.accentGlow(0.3) }}
+          />
           <span className="font-display font-bold text-xl tracking-[0.2em] text-mist">
             CORNERSTONE
           </span>
