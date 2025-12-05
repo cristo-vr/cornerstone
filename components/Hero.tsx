@@ -29,7 +29,7 @@ export const Hero: React.FC = () => {
               className="w-1.5 h-1.5 bg-orange rounded-full animate-pulse"
               style={{ boxShadow: brandEffects.accentGlow(0.6) }}
             />
-            <span className="text-xs uppercase tracking-widest text-mist/60 font-display">Accepting New Partners Q4 2024</span>
+            <span className="text-xs uppercase tracking-widest text-mist/60 font-display">The Age of AI is here. Are you ready?</span>
           </motion.div>
 
           <motion.h1
