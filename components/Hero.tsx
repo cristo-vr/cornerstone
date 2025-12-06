@@ -79,9 +79,11 @@ export const Hero: React.FC = () => {
             transition={{ duration: 1.5, ease: "easeOut" }}
             className="w-full h-full"
           >
-             <Suspense fallback={<div className="w-full h-full flex items-center justify-center text-steel font-mono text-xs">Loading Architecture...</div>}>
-                <InteractiveScene />
-             </Suspense>
+             <div className="w-full h-full rounded-xl border border-steel/40 bg-surface/40 backdrop-blur-sm shadow-[0_0_0_1px_rgba(255,255,255,0.02)] overflow-hidden">
+               <Suspense fallback={<div className="w-full h-full flex items-center justify-center text-steel font-mono text-xs">Loading Architecture...</div>}>
+                  <InteractiveScene />
+               </Suspense>
+             </div>
           </motion.div>
         </div>
       </div>
